@@ -567,175 +567,7 @@ ul {
     color: #a0aec0;
 }
 
-/* Responsive */
-@media (max-width: 992px) {
-    .home, .spending, .design, .customers, .help-content, .feature-item, .feature-item.reverse {
-        flex-direction: column;
-        text-align: center;
-    }
-    
-    .home-banner, .spending-content, .design-content, .customers-content, .stats-left, .feature-text-content {
-        max-width: 100%;
-    }
-    
-    .stats-right {
-        width: 100%;
-        margin-top: 40px;
-    }
-    
-    .home-logo, .spending-img, .design-img, .customers > img, .feature-image-content {
-        margin-top: 40px;
-    }
-    
-    .card-container, .blog-cards, .benefits-grid, .blog-posts-grid, .pricing-grid {
-        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    }
-    
-    .footer-top {
-        flex-direction: column;
-        align-items: center;
-        text-align: center;
-    }
-    
-    .footer-links {
-        justify-content: center;
-        flex-wrap: wrap;
-        width: 100%;
-        gap: 40px;
-        text-align: left;
-    }
-    
-    .pricing-card.premium {
-        transform: scale(1);
-    }
-    .pricing-card.premium:hover {
-        transform: translateY(-10px);
-    }
-}
 
-@media (max-width: 768px) {
-    .card-container, .blog-cards, .pricing-grid, .benefits-grid, .blog-posts-grid {
-        grid-template-columns: 1fr;
-        justify-items: center;
-    }
-    
-    .card, .blog-card, .benefit-card, .blog-post-card, .pricing-card {
-        width: 100%;
-        max-width: 420px;
-    }
-    
-    .pricing-card {
-        padding: 35px 24px;
-    }
-    
-    .benefit-card {
-        padding: 30px 20px;
-    }
-    
-    .post-content {
-        padding: 20px;
-    }
-    
-    .mobile-menu-toggle {
-        display: flex;
-    }
-    
-    .header-content {
-        flex-wrap: wrap;
-    }
-    
-    .list-items, .register-button {
-        display: none;
-        width: 100%;
-        text-align: center;
-        margin-top: 20px;
-    }
-    
-    .header-content.mobile-menu-open .list-items,
-    .header-content.mobile-menu-open .register-button {
-        display: block;
-    }
-    
-    .header-content.mobile-menu-open .list-items ul {
-        flex-direction: column;
-        gap: 20px;
-    }
-    
-    .header-content.mobile-menu-open .register-button {
-        margin-bottom: 10px;
-    }
-    
-    .home-banner h1 {
-        font-size: 2.5rem;
-    }
-    
-    .stats-right {
-        grid-template-columns: 1fr;
-        gap: 20px;
-    }
-
-    .client-img {
-        justify-content: center;
-    }
-    
-    .feature-item, .feature-item.reverse {
-        gap: 30px;
-        margin-bottom: 60px;
-        margin-top: 0;
-    }
-    
-    .feature-image-content {
-        margin-top: 20px;
-    }
-
-    .features-hero-section h1, .community-hero-section h1, .blog-hero-section h1, .pricing-hero-section h1 {
-        font-size: 2.5rem;
-    }
-    
-    .demo-content h1 {
-        font-size: 2.5rem;
-    }
-
-    .section-title, .community-cta-section h2, .blog-cta-section h2 {
-        font-size: 2rem;
-    }
-    
-    .footer-links {
-        flex-direction: column;
-        text-align: center;
-    }
-    
-    .subscription-form {
-        flex-direction: column;
-    }
-    .subscription-form input {
-        border-radius: 8px;
-        margin-bottom: 10px;
-    }
-    .subscription-form button {
-        border-radius: 8px;
-        width: 100%;
-    }
-    
-    .home-section, .spending-section, .design-section, .stats-section, .customers-section, .marketing-section, .demo-section, .features-hero-section, .community-hero-section, .blog-hero-section, .pricing-hero-section, .features-list-section, .community-benefits-section, .blog-posts-section, .pricing-cards-section {
-        padding: 50px 0;
-    }
-}
-
-@media (max-width: 480px) {
-    .blog-info {
-        margin: -50px 10px 0;
-        padding: 15px;
-    }
-    
-    .pricing-card {
-        padding: 30px 15px;
-    }
-    
-    .pricing-card h2 {
-        font-size: 2.8rem;
-    }
-}
 
 /* Pages General */
 .hero-subtitle {
@@ -1071,4 +903,174 @@ ul {
 }
 .btn-primary.reverse:hover {
     background-color: #f8fafc;
+}
+
+/* Responsive Styles Moved to Bottom to Override Page-Specific Rules */
+@media (max-width: 992px) {
+    .home, .spending, .design, .customers, .help-content, .feature-item, .feature-item.reverse {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .home-banner, .spending-content, .design-content, .customers-content, .stats-left, .feature-text-content {
+        max-width: 100%;
+    }
+    
+    .stats-right {
+        width: 100%;
+        margin-top: 40px;
+    }
+    
+    .home-logo, .spending-img, .design-img, .customers > img, .feature-image-content {
+        margin-top: 40px;
+    }
+    
+    .card-container, .blog-cards, .benefits-grid, .blog-posts-grid, .pricing-grid {
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    }
+    
+    .footer-top {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    
+    .footer-links {
+        justify-content: center;
+        flex-wrap: wrap;
+        width: 100%;
+        gap: 40px;
+        text-align: left;
+    }
+    
+    .pricing-card.premium {
+        transform: scale(1);
+    }
+    .pricing-card.premium:hover {
+        transform: translateY(-10px);
+    }
+}
+
+@media (max-width: 768px) {
+    .card-container, .blog-cards, .pricing-grid, .benefits-grid, .blog-posts-grid {
+        grid-template-columns: 1fr;
+        justify-items: center;
+    }
+    
+    .card, .blog-card, .benefit-card, .blog-post-card, .pricing-card {
+        width: 100%;
+        max-width: 420px;
+    }
+    
+    .pricing-card {
+        padding: 35px 24px;
+    }
+    
+    .benefit-card {
+        padding: 30px 20px;
+    }
+    
+    .post-content {
+        padding: 20px;
+    }
+    
+    .mobile-menu-toggle {
+        display: flex;
+    }
+    
+    .header-content {
+        flex-wrap: wrap;
+    }
+    
+    .list-items, .register-button {
+        display: none;
+        width: 100%;
+        text-align: center;
+        margin-top: 20px;
+    }
+    
+    .header-content.mobile-menu-open .list-items,
+    .header-content.mobile-menu-open .register-button {
+        display: block;
+    }
+    
+    .header-content.mobile-menu-open .list-items ul {
+        flex-direction: column;
+        gap: 20px;
+    }
+    
+    .header-content.mobile-menu-open .register-button {
+        margin-bottom: 10px;
+    }
+    
+    .home-banner h1 {
+        font-size: 2.5rem;
+    }
+    
+    .stats-right {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .client-img {
+        justify-content: center;
+    }
+    
+    .feature-item, .feature-item.reverse {
+        gap: 30px;
+        margin-bottom: 60px;
+        margin-top: 0;
+    }
+    
+    .feature-image-content {
+        margin-top: 20px;
+    }
+
+    .features-hero-section h1, .community-hero-section h1, .blog-hero-section h1, .pricing-hero-section h1 {
+        font-size: 2.5rem;
+    }
+    
+    .demo-content h1 {
+        font-size: 2.5rem;
+    }
+
+    .section-title, .community-cta-section h2, .blog-cta-section h2 {
+        font-size: 2rem;
+    }
+    
+    .footer-links {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .subscription-form {
+        flex-direction: column;
+    }
+    .subscription-form input {
+        border-radius: 8px;
+        margin-bottom: 10px;
+    }
+    .subscription-form button {
+        border-radius: 8px;
+        width: 100%;
+    }
+    
+    .home-section, .spending-section, .design-section, .stats-section, .customers-section, .marketing-section, .demo-section, .features-hero-section, .community-hero-section, .blog-hero-section, .pricing-hero-section, .features-list-section, .community-benefits-section, .blog-posts-section, .pricing-cards-section {
+        padding: 50px 0;
+    }
+}
+
+@media (max-width: 480px) {
+    .blog-info {
+        margin: -50px 10px 0;
+        padding: 15px;
+    }
+    
+    .pricing-card {
+        padding: 30px 15px;
+    }
+    
+    .pricing-card h2 {
+        font-size: 2.8rem;
+    }
 }
