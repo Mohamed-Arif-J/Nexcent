@@ -616,6 +616,24 @@ ul {
 @media (max-width: 768px) {
     .card-container, .blog-cards, .pricing-grid, .benefits-grid, .blog-posts-grid {
         grid-template-columns: 1fr;
+        justify-items: center;
+    }
+    
+    .card, .blog-card, .benefit-card, .blog-post-card, .pricing-card {
+        width: 100%;
+        max-width: 420px;
+    }
+    
+    .pricing-card {
+        padding: 35px 24px;
+    }
+    
+    .benefit-card {
+        padding: 30px 20px;
+    }
+    
+    .post-content {
+        padding: 20px;
     }
     
     .mobile-menu-toggle {
@@ -701,6 +719,21 @@ ul {
     
     .home-section, .spending-section, .design-section, .stats-section, .customers-section, .marketing-section, .demo-section, .features-hero-section, .community-hero-section, .blog-hero-section, .pricing-hero-section, .features-list-section, .community-benefits-section, .blog-posts-section, .pricing-cards-section {
         padding: 50px 0;
+    }
+}
+
+@media (max-width: 480px) {
+    .blog-info {
+        margin: -50px 10px 0;
+        padding: 15px;
+    }
+    
+    .pricing-card {
+        padding: 30px 15px;
+    }
+    
+    .pricing-card h2 {
+        font-size: 2.8rem;
     }
 }
 
