@@ -1,5 +1,9 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
 
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
 :root {
     --primary-green: #22c55e;
     --primary-green-hover: #15803d;
@@ -565,12 +569,12 @@ ul {
 
 /* Responsive */
 @media (max-width: 992px) {
-    .home, .spending, .design, .customers, .help-content {
+    .home, .spending, .design, .customers, .help-content, .feature-item, .feature-item.reverse {
         flex-direction: column;
         text-align: center;
     }
     
-    .home-banner, .spending-content, .design-content, .customers-content, .stats-left {
+    .home-banner, .spending-content, .design-content, .customers-content, .stats-left, .feature-text-content {
         max-width: 100%;
     }
     
@@ -579,12 +583,12 @@ ul {
         margin-top: 40px;
     }
     
-    .home-logo, .spending-img, .design-img, .customers > img {
+    .home-logo, .spending-img, .design-img, .customers > img, .feature-image-content {
         margin-top: 40px;
     }
     
     .card-container, .blog-cards, .benefits-grid, .blog-posts-grid, .pricing-grid {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
     }
     
     .footer-top {
@@ -657,10 +661,13 @@ ul {
     }
     
     .feature-item, .feature-item.reverse {
-        flex-direction: column;
-        text-align: center;
         gap: 30px;
         margin-bottom: 60px;
+        margin-top: 0;
+    }
+    
+    .feature-image-content {
+        margin-top: 20px;
     }
 
     .features-hero-section h1, .community-hero-section h1, .blog-hero-section h1, .pricing-hero-section h1 {
